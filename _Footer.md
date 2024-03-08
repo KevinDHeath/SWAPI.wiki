@@ -1,1 +1,1 @@
-﻿Star Wars API Projects
+﻿Star Wars API
