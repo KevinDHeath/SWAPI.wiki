@@ -1,4 +1,3 @@
-- [Welcome to the SWAPI for C# Project](Home)
 - [SWAPI.Data Namespace](N_SWAPI_Data)
   - [Factory Class](T_SWAPI_Data_Factory)
 - [SWAPI.Data.Models Namespace](N_SWAPI_Data_Models)
