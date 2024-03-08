@@ -5,7 +5,7 @@ classes that can be consumed by a custom Application. Examples of how to use it 
 ## Getting Started
 It is based on <a href="https://github.com/M-Yankov/SWapi-CSharp/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">SWapi-CSharp</a>
 with the following changes:
-<ul><li><p>Upgraded from .Net Framework 4.5 to .NET 7</p></li>
+<ul><li><p>Upgraded from .Net Framework 4.5 to .NET 8</p></li>
   <li><p>Removed the dependency on the Newtonsoft.Json NuGet package and replaced it with System.Text.Json</p></li>
   <li><p>Replaced the use of WebRequest <em>(which was deprecated in .NET 6)</em> with HttpClient.</p></li>
   <li><p>Removed the sample JSON files in the Example project and replaced them with a full set of SWAPI data files.</p></li>
